@@ -8,6 +8,15 @@ You can always find the latest zip here: https://github.com/Dukko/mergerofmods/r
 ### Where's my load order tho
 The load order is always updated here: https://github.com/Dukko/mergerofmods/blob/main/loadorder.txt
 
+### I fired up Irony and did **the things** but I saw Merge. What is. How.
+(info blatantly ripped from LordOfLA's collection page)
+
+The basic mode will smush everything as loose files into a single "mega mod" folder in your Stellaris documents folder.
+Compress will copy each mod as an individual zip to the same place.
+Using compress mode you will have a working set of mods for as long as you want to keep them around.
+Basic mode is the fastest to merge, compress gives the most flexible result.
+This will result in the game starting in around 1 to 2 minutes instead of 10-15 minimum.
+
 ### I found an ugly nasty bug or I want to suggest a new mod for consideration
 Bug reports and mod suggestions go **HERE**: https://github.com/Dukko/mergerofmods/issues
 
