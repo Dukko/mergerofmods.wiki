@@ -11,7 +11,7 @@ The load order is always updated here: https://github.com/Dukko/mergerofmods/blo
 ### I found an ugly nasty bug or I want to suggest a new mod for consideration
 Bug reports and mod suggestions go **HERE**: https://github.com/Dukko/mergerofmods/issues
 
-###I can't do _thing_
+### I can't do _thing_
 Follow these troubleshooting steps and try again
 1. Quit Stellaris and Stellaris (Paradox) Launcher
 2. Unsubscribe from all mods. Stellaris Workshop -> Your files (under your avatar) -> Subscribed items - > Unsubscribe From All .
