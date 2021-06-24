@@ -27,11 +27,11 @@ Follow these troubleshooting steps and try again
 3. Quit Steam
 4. Go to SteamLibrary\steamapps\workshop\content\281990 and delete everything.
 5. Go to C:\Users\%username%\Documents\Paradox Interactive\Stellaris and delete the following files:
-5.1. dlc_load.json
-5.2. game_data.json
-5.3. launcher-v2.sqlite
-5.4. mods_registry.json
-5.5. everything inside last_mods={ } in settings.txt
+5. 1. dlc_load.json
+5. 2. game_data.json
+5. 3. launcher-v2.sqlite
+5. 4. mods_registry.json
+5. 5. everything inside last_mods={ } in settings.txt
 6. Restart Steam.
 7. Open Paradox launcher.
 8. Close Paradox launcher.
