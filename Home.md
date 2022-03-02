@@ -2,8 +2,8 @@
 
 ## FAQ
 ### What's the latest release??? 
-You can always find the latest zip here: https://github.com/Dukko/mergerofmods/releases
-╰✧ DON'T FORGET TO ACTUALLY DOWNLOAD MODS **HERE**: https://steamcommunity.com/sharedfiles/filedetails/?id=2458404141
+You can always find the latest zip in the main files. Download the file called LIBRA.zip
+╰✧ DON'T FORGET TO ACTUALLY DOWNLOAD MODS **HERE**: https://steamcommunity.com/workshop/filedetails/?id=2770171323
 
 ### Where's my load order tho
 The load order is always updated here: https://github.com/Dukko/mergerofmods/blob/main/loadorder.txt
