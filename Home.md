@@ -6,7 +6,7 @@ You can always find the latest zip in the main files. Download the file called L
 ╰✧ DON'T FORGET TO ACTUALLY DOWNLOAD MODS **HERE**: https://steamcommunity.com/workshop/filedetails/?id=2770171323
 
 ### Where's my load order tho
-The load order is always updated here: https://github.com/Dukko/mergerofmods/blob/main/loadorder.txt
+Check main page. It says loadorder__currentversionname_.txt
 
 ### I fired up Irony and did **the things** but I saw Merge. What is. How.
 (info blatantly ripped from LordOfLA's collection page)
