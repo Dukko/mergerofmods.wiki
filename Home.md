@@ -22,7 +22,8 @@ Bug reports and mod suggestions go **HERE**: https://github.com/Dukko/mergerofmo
 
 ### I can't do _thing_
 Follow these troubleshooting steps and try again
-https://stellaris.paradoxwikis.com/Modding#Troubleshooting_mod_installation
+1. https://stellaris.paradoxwikis.com/Modding#Troubleshooting_mod_installation
+1. https://stellaris.paradoxwikis.com/Modding#Purging_all_mods
 
 ### I NEED HELP OMG DUKKO JEEZ
 Join the Stellaris Modding Den and ask nicely for help: https://discord.gg/MUFmb2N3RR
