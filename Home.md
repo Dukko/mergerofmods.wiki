@@ -3,10 +3,10 @@
 ## FAQ
 ### What's the latest release??? 
 You can always find the latest zip in the main files. Download the file called LIBRA.zip
-╰✧ DON'T FORGET TO ACTUALLY DOWNLOAD MODS **HERE**: https://steamcommunity.com/workshop/filedetails/?id=2770171323
+╰✧ DON'T FORGET TO ACTUALLY DOWNLOAD MODS IN THE COLLECTION. FIND LATEST LINK IN README
 
 ### Where's my load order tho
-Check main page. It says loadorder__currentversionname_.txt
+No need for one. Use Irony and import files.
 
 ### I fired up Irony and did **the things** but I saw Merge. What is. How.
 (info blatantly ripped from LordOfLA's collection page)
