@@ -1,30 +1,33 @@
-# Welcome to The Merger of Mods wiki!
+# FAQ
 
-## FAQ
-### What's the latest release??? 
-You can always find the latest zip in the main files. Download the file called LIBRA.zip
-╰✧ DON'T FORGET TO ACTUALLY DOWNLOAD MODS IN THE COLLECTION. FIND LATEST LINK IN README
+## What's the latest release?
 
-### Where's my load order tho
-No need for one. Use Irony and import files.
+Download the latest zip from the [[main repo](https://github.com/Dukko/mergerofmods/blob/master/vanillaish.zip)](https://github.com/Dukko/mergerofmods/blob/master/vanillaish.zip). Make sure you also subscribe to and download all mods in the collection — see the [[README](https://github.com/Dukko/mergerofmods/blob/master/README.md)](https://github.com/Dukko/mergerofmods/blob/master/README.md) for setup steps.
 
-### I fired up Irony and did **the things** but I saw Merge. What is. How.
-(info blatantly ripped from LordOfLA's collection page)
+## Do I need a load order?
 
-The basic mode will smush everything as loose files into a single "mega mod" folder in your Stellaris documents folder.
-Compress will copy each mod as an individual zip to the same place.
-Using compress mode you will have a working set of mods for as long as you want to keep them around.
-Basic mode is the fastest to merge, compress gives the most flexible result.
-This will result in the game starting in around 1 to 2 minutes instead of 10-15 minimum.
+No. Just use Irony Mod Manager and import the zip.
 
-### I found an ugly nasty bug or I want to suggest a new mod for consideration
-Bug reports and mod suggestions go **HERE**: https://github.com/Dukko/mergerofmods/issues
+## Irony is asking me about Basic vs Compress mode. What's the difference?
 
-### I can't do _thing_
-Follow these troubleshooting steps and try again
-1. https://stellaris.paradoxwikis.com/Modding#Troubleshooting_mod_installation
-1. https://stellaris.paradoxwikis.com/Modding#Purging_all_mods
+*(Credit: LordOfLA)*
 
-### I NEED HELP OMG DUKKO JEEZ
-Join the Stellaris Modding Den and ask nicely for help: https://discord.gg/MUFmb2N3RR
+- **Basic** — merges everything into a single "mega mod" folder in your Stellaris documents folder. Fastest to merge.
+- **Compress** — copies each mod as an individual zip to the same location. More flexible; the merged result stays usable long-term.
 
+Either way, the game will load in roughly 1–2 minutes instead of 10–15.
+
+## I found a bug or want to suggest a mod
+
+Open an issue on the [[GitHub issues page](https://github.com/Dukko/mergerofmods/issues)](https://github.com/Dukko/mergerofmods/issues).
+
+## Something isn't working
+
+Try these Paradox wiki troubleshooting guides in order:
+
+1. [[Troubleshooting mod installation](https://stellaris.paradoxwikis.com/Modding#Troubleshooting_mod_installation)](https://stellaris.paradoxwikis.com/Modding#Troubleshooting_mod_installation)
+2. [[Purging all mods](https://stellaris.paradoxwikis.com/Modding#Purging_all_mods)](https://stellaris.paradoxwikis.com/Modding#Purging_all_mods)
+
+## I still need help
+
+Join the [[Stellaris Modding Den](https://discord.gg/MUFmb2N3RR)](https://discord.gg/MUFmb2N3RR) and ask nicely.
